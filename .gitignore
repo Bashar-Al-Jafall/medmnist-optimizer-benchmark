@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets (downloaded automatically on first run)
+*.npz
+.medmnist/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Optuna databases
+*.db
+*.sqlite3
+
+# Editor and operating system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
