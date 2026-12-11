@@ -1,0 +1,16 @@
+# Experiments were run with Python 3.10.
+# For GPU training, first install the matching PyTorch build from https://pytorch.org.
+
+torch>=2.0
+torchvision>=0.15
+medmnist>=2.2
+optuna>=3.0
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
+
+# For the hyperparameter search notebooks
+jupyter
+ipywidgets
