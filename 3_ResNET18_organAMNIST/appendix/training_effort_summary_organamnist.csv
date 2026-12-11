@@ -1,0 +1,6 @@
+optimizer,batch_size,epochs,runtime_min
+SGD,32,27,6
+Adam,64,30,4
+AdamW,32,33,7
+RMSprop,32,30,6
+Adagrad,32,27,6
